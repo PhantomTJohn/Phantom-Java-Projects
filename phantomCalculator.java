@@ -1,8 +1,8 @@
 import java.util.Scanner;
 
-public class circleCalculations {
+public class phantomCalculator {
     public static void main(String[] args) {
-
+        // This program calculates the circumference, area & volume of a circle once the radius is given
         // circumference = 2 * Math.PI * radius;
         // area = Math.PI * Math.pow(radius, 2);
         // volume = (4.0 / 3.0) * Math.PI * Math.pow(radius, 3)
@@ -36,8 +36,9 @@ public class circleCalculations {
             System.out.println("\nThank you for calculating with our product. Feel free to contact us for suggestions");
         }
         else {
-            System.out.println("Thank you for calculating with our product. Feel free to contact us for feedbacks & suggestions");
+            System.out.println("Thank you for calculating with the Phantom Calculator. Feel free to contact us for feedbacks & suggestions");
         }
         circle.close();
     }
 }
+
